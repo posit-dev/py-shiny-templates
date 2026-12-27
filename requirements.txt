@@ -2,6 +2,7 @@
 -r basic-app-plot/requirements.txt
 -r basic-navigation/requirements.txt
 -r basic-sidebar/requirements.txt
+-r batch-export/requirements.txt
 -r dashboard-tips/requirements.txt
 -r dashboard/requirements.txt
 -r database-explorer/requirements.txt
