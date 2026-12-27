@@ -1,0 +1,5 @@
+{
+  "id": "batch-export",
+  "title": "Export a reviewed batch",
+  "description": "Keep a CSV download tied to a snapshot while you inspect other results."
+}
